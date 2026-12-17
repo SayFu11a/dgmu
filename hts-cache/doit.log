@@ -1,5 +1,5 @@
--qwr3%e0C2%Ps2u1%s%uN0%I0p3DaK0m5000000,0H0%kf2A50000000%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "ru, en, *" https://dgmu.ru/ -O1 "D:\\web\\site\\dgmu" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.ico +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf -*.mp4 -*.webm -*.avi -*.zip -*.rar -*.pdf -*.doc -*.docx -ad.doubleclick.net/* -mime:application/foobar
-File generated automatically on Thu, 17 Dec 2026 12:22:56, do NOT edit
+-qir3%e0C2%Ps2u1%s%uN0%I0p3DaK0m5000000,0H0%kf2A50000000%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "ru, en, *" https://dgmu.ru/ -O1 "D:\\web\\site\\dgmu" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.ico +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf -*.mp4 -*.webm -*.avi -*.zip -*.rar -*.pdf -*.doc -*.docx -ad.doubleclick.net/* -mime:application/foobar
+File generated automatically on Thu, 17 Dec 2026 17:30:16, do NOT edit
 
 To update a mirror, just launch httrack without any parameters
 The existing cache will be used (and modified)
