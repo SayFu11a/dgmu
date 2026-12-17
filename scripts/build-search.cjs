@@ -24,8 +24,6 @@ for (const file of htmlFiles(siteDir)) {
   // Leave those machine-readable endpoints intact.
   if (!/<html\b/i.test(html)) continue;
 
-  const depth = path.dirname(relativeFile) === '.' ? 0 : path.dirname(relativeFile).split('/').length;
-  const rootPrefix = '../'.repeat(depth);
 
   // Prefer the content area, falling back to body for older pages without <main>.
   const isSearchTemplate = relativeFile === searchPage || /class=["'][^"']*site-search-results/i.test(html);
@@ -48,7 +46,7 @@ for (const file of htmlFiles(siteDir)) {
 
   // Point all icons and search forms to a stable local page. HTTrack can rename
   // generated indexNNNN.html files between mirror updates, so never depend on them.
-  const localPath = `${rootPrefix}${searchPage}`;
+  const localPath = '/';
   const searchLink = html.match(/<a\b[^>]*\baria-label=["']Поиск["'][^>]*>/i);
   if (searchLink) {
     const hrefMatch = searchLink[0].match(/\bhref=["']([^"']+)["']/i);
@@ -68,8 +66,11 @@ for (const file of htmlFiles(siteDir)) {
     return tag.replace(/>$/, ` action="${localAction}">`);
   });
 
-  const scriptTag = `<script defer src="${escapeAttribute(`${rootPrefix}local-search.js`)}"></script>`;
-  if (!html.includes('local-search.js')) {
+  const scriptTag = `<script defer src="/dgmu.ru/local-search.js"></script>`;
+  const localSearchScript = /<script\b[^>]*\bsrc=["'][^"']*local-search\.js[^"']*["'][^>]*><\/script>/i;
+  if (localSearchScript.test(html)) {
+    html = html.replace(localSearchScript, scriptTag);
+  } else if (!html.includes('local-search.js')) {
     if (/<\/body>/i.test(html)) html = html.replace(/<\/body>/i, `${scriptTag}\n</body>`);
     else if (/<\/html>/i.test(html)) html = html.replace(/<\/html>/i, `${scriptTag}\n</html>`);
     else html += `\n${scriptTag}\n`;

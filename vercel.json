@@ -1,0 +1,31 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/dgmu.ru/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s"
+        }
+      ],
+      "destination": "/dgmu.ru/search.html"
+    },
+    {
+      "source": "/",
+      "destination": "/dgmu.ru/index.html"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/dgmu.ru/:path*"
+    }
+  ]
+}
