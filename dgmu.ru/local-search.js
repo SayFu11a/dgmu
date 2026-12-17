@@ -6,7 +6,7 @@
   const searchAnchor = document.querySelector('a[aria-label="Поиск"]');
   const searchPage = searchAnchor
     ? new URL(searchAnchor.getAttribute('href'), window.location.href)
-    : new URL('search.html', siteRoot);
+    : new URL('/', window.location.origin);
   searchPage.search = '';
   searchPage.hash = '';
 
@@ -71,7 +71,7 @@
   const query = new URLSearchParams(window.location.search).get('s')?.trim() || '';
   input.value = query;
   if (!query) {
-    summary.textContent = 'Введите название материала или ключевые слова. Поиск работает по сохранённым страницам сайта.';
+    summary.textContent = 'Введите название материала или ключевые слова.';
     input.focus({ preventScroll: true });
     return;
   }
