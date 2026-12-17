@@ -6,7 +6,7 @@
   const searchAnchor = document.querySelector('a[aria-label="Поиск"]');
   const searchPage = searchAnchor
     ? new URL(searchAnchor.getAttribute('href'), window.location.href)
-    : new URL('index1919.html', siteRoot);
+    : new URL('search.html', siteRoot);
   searchPage.search = '';
   searchPage.hash = '';
 

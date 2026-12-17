@@ -3,7 +3,7 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 
 const siteDir = path.resolve(__dirname, '..', 'dgmu.ru');
-const searchPage = 'index1919.html';
+const searchPage = 'search.html';
 
 function htmlFiles(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -46,31 +46,27 @@ for (const file of htmlFiles(siteDir)) {
   html = html.replace(/<(aside|header|nav|footer)\b(?![^>]*\bdata-pagefind-ignore\b)([^>]*)>/gi,
     '<$1$2 data-pagefind-ignore>');
 
-  // Make search icons and forms target the mirrored search template, never dgmu.ru.
+  // Point all icons and search forms to a stable local page. HTTrack can rename
+  // generated indexNNNN.html files between mirror updates, so never depend on them.
+  const localPath = `${rootPrefix}${searchPage}`;
   const searchLink = html.match(/<a\b[^>]*\baria-label=["']Поиск["'][^>]*>/i);
   if (searchLink) {
     const hrefMatch = searchLink[0].match(/\bhref=["']([^"']+)["']/i);
-    if (hrefMatch) {
-      const originalHref = hrefMatch[1];
-      const isOriginalSite = /^https?:\/\/dgmu\.ru\//i.test(originalHref);
-      const rawPath = originalHref.split('?')[0];
-      const localPath = isOriginalSite || rawPath === '/'
-        ? `${rootPrefix}${searchPage}`
-        : rawPath;
-      const localHref = `${localPath}?s=`;
-      const updatedAnchor = searchLink[0].replace(hrefMatch[0], `href="${escapeAttribute(localHref)}"`);
-      html = html.replace(searchLink[0], updatedAnchor);
-
-      const localAction = escapeAttribute(localPath);
-      html = html.replace(/<form\b[^>]*>/gi, (tag) => {
-        if (!/\brole=["']search["']/i.test(tag)) return tag;
-        if (/\baction=["'][^"']*["']/i.test(tag)) {
-          return tag.replace(/\baction=["'][^"']*["']/i, `action="${localAction}"`);
-        }
-        return tag.replace(/>$/, ` action="${localAction}">`);
-      });
-    }
+    const localHref = `${localPath}?s=`;
+    const updatedAnchor = hrefMatch
+      ? searchLink[0].replace(hrefMatch[0], `href="${escapeAttribute(localHref)}"`)
+      : searchLink[0].replace(/>$/, ` href="${escapeAttribute(localHref)}">`);
+    html = html.replace(searchLink[0], updatedAnchor);
   }
+
+  const localAction = escapeAttribute(localPath);
+  html = html.replace(/<form\b[^>]*>/gi, (tag) => {
+    if (!/\brole=["']search["']/i.test(tag)) return tag;
+    if (/\baction=["'][^"']*["']/i.test(tag)) {
+      return tag.replace(/\baction=["'][^"']*["']/i, `action="${localAction}"`);
+    }
+    return tag.replace(/>$/, ` action="${localAction}">`);
+  });
 
   const scriptTag = `<script defer src="${escapeAttribute(`${rootPrefix}local-search.js`)}"></script>`;
   if (!html.includes('local-search.js')) {
