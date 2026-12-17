@@ -1,223 +1,117 @@
-HTTrack3.52-0 launched on Thu, 17 Dec 2026 17:30:16 at https://dgmu.ru/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.ico +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf -*.mp4 -*.webm -*.avi -*.zip -*.rar -*.pdf -*.doc -*.docx -ad.doubleclick.net/* -mime:application/foobar
-(winhttrack -qir3%e0C2%Ps2u1%s%uN0%I0p3DaK0m5000000,0H0%kf2A50000000%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "ru, en, *" https://dgmu.ru/ -O1 D:\web\site\dgmu +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.ico +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf -*.mp4 -*.webm -*.avi -*.zip -*.rar -*.pdf -*.doc -*.docx -ad.doubleclick.net/* -mime:application/foobar )
+HTTrack3.52-0 launched on Thu, 17 Dec 2026 20:25:58 at https://dgmu.ru/ https://dgmu.ru/svedeniya-o-predstoyashhih-zashhitah/ https://dgmu.ru/news/vnutrivuzovskij-intellektualnyj-brejn-ring-ekologiya-i-zashhita-okruzhayushhej-sredy-2/ https://dgmu.ru/news/vnutrivuzovskij-intellektualnyj-brejn-ring-ekologiya-i-zashhita-okruzhayushhej-sredy/ https://dgmu.ru/news/aktivisty-profsoyuznogo-komiteta-proveli-lektsiyu-zashhita-zhivotnyh-v-litsee-22/ https://dgmu.ru/ob-universitete/zashhita-personalnyh-dannyh/ https://dgmu.ru/news/proekt-studentki-dgmu-v-chisle-luchshih-na-tvoyom-hode/ https://dgmu.ru/rabochie-uchebnye-programmy-obshhaya-gigiena-fakulteta-podgotovki-kadrov-vysshej-kvalifikatsii-ordinatura-2026-god/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.ico +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.pdf +*.doc +*.docx +*.xls +*.xlsx -*.mp4 -*.webm -*.avi -*.zip -*.rar -*?* -*/feed/* -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qir3%e0C2%Ps2u1%s%uN0%I0p3DaK0m5000000,0H0%kf2A50000000%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "ru, en, *" https://dgmu.ru/ https://dgmu.ru/svedeniya-o-predstoyashhih-zashhitah/ https://dgmu.ru/news/vnutrivuzovskij-intellektualnyj-brejn-ring-ekologiya-i-zashhita-okruzhayushhej-sredy-2/ https://dgmu.ru/news/vnutrivuzovskij-intellektualnyj-brejn-ring-ekologiya-i-zashhita-okruzhayushhej-sredy/ https://dgmu.ru/news/aktivisty-profsoyuznogo-komiteta-proveli-lektsiyu-zashhita-zhivotnyh-v-litsee-22/ https://dgmu.ru/ob-universitete/zashhita-personalnyh-dannyh/ https://dgmu.ru/news/proekt-studentki-dgmu-v-chisle-luchshih-na-tvoyom-hode/ https://dgmu.ru/rabochie-uchebnye-programmy-obshhaya-gigiena-fakulteta-podgotovki-kadrov-vysshej-kvalifikatsii-ordinatura-2026-god/ -O1 D:\web\site\dgmu +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.ico +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.pdf +*.doc +*.docx +*.xls +*.xlsx -*.mp4 -*.webm -*.avi -*.zip -*.rar -*?* -*/feed/* -ad.doubleclick.net/* -mime:application/foobar )
 
 Information, Warnings and Errors reported for this mirror:
 note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
 	such as username/password authentication for websites mirrored in this project
 	do not share these files/folders if you want these information to remain private
 
-17:30:16	Warning: 	* security warning: maximum bandwidth limited to 10000000 to avoid server overload
-17:30:17	Info: 	Note: due to https://dgmu.ru remote robots.txt rules, links beginning with these path will be forbidden: /wp-admin/ (see in the options to disable this)
-17:30:19	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/xmlrpc0db0.php (756 bytes), matching the cached size: https://dgmu.ru/xmlrpc.php?rsd
-17:30:27	Warning: 	Moved Permanently for https://dgmu.ru/sotrudnikam/
-17:30:27	Warning: 	File has moved from https://dgmu.ru/sotrudnikam/ to https://dgmu.ru/articles/sotrudnikam-fgbou-vo-dgmu-minzdrava-rossii-v-tselyah-bezopasnosti-pri-uchashhennyh-sluchayah-telefonnogo-moshennichestva/
-17:30:38	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-7-.jpeg (209579 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-7-.jpeg
-17:30:47	Warning: 	Moved Permanently for https://dgmu.ru/library/
-17:30:47	Warning: 	File has moved from https://dgmu.ru/library/ to https://dgmu.ru/biblioteka/
-17:30:47	Warning: 	Moved Permanently for https://dgmu.ru/departments/
-17:30:47	Warning: 	File has moved from https://dgmu.ru/departments/ to https://dgmu.ru/kafedry-2/
-17:30:53	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-admin/admin-ajax7a1a.json (410 bytes), matching the cached size: https://dgmu.ru/wp-admin/admin-ajax.php?action=dgmu_captcha_challenge&scope=appeal
-17:30:59	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/themes/dgmu-final/assets/img/hero-building.jpg (71030 bytes), matching the cached size: https://dgmu.ru/wp-content/themes/dgmu-final/assets/img/hero-building.jpg
-17:31:08	Warning: 	Moved Permanently for https://dgmu.ru/management/
-17:31:08	Warning: 	File has moved from https://dgmu.ru/management/ to https://dgmu.ru/sveden/managers/
-17:31:08	Warning: 	Moved Permanently for https://dgmu.ru/structure/
-17:31:08	Warning: 	File has moved from https://dgmu.ru/structure/ to https://dgmu.ru/sveden/struct/
-17:31:08	Warning: 	Moved Permanently for https://dgmu.ru/documents/
-17:31:08	Warning: 	File has moved from https://dgmu.ru/documents/ to https://dgmu.ru/lokalnye-normativnye-akty/
-17:31:09	Warning: 	Moved Permanently for https://dgmu.ru/abitur/
-17:31:09	Warning: 	File has moved from https://dgmu.ru/abitur/ to https://dgmu.ru/priemnaya-kampaniya/
-17:31:09	Warning: 	Moved Permanently for https://dgmu.ru/faculties/
-17:31:09	Warning: 	File has moved from https://dgmu.ru/faculties/ to https://dgmu.ru/fakultety/
-17:31:11	Warning: 	Moved Permanently for https://dgmu.ru/faq/
-17:31:11	Warning: 	File has moved from https://dgmu.ru/faq/ to https://dgmu.ru/chasto-zadavaemye-voprosy/
-17:31:11	Warning: 	Moved Permanently for https://dgmu.ru/schedule/
-17:31:11	Warning: 	File has moved from https://dgmu.ru/schedule/ to https://dgmu.ru/studentu/raspisanie-zanyatij/
-17:31:12	Warning: 	Moved Permanently for https://dgmu.ru/science/
-17:31:12	Warning: 	File has moved from https://dgmu.ru/science/ to https://dgmu.ru/nauka/
-17:31:12	Warning: 	Moved Permanently for https://dgmu.ru/vakansii/
-17:31:12	Warning: 	File has moved from https://dgmu.ru/vakansii/ to https://dgmu.ru/articles/vakansii-dlya-trudoustrojstva-vypusknikov-fgbou-vo-dgmu/
-17:31:12	Warning: 	Moved Permanently for https://dgmu.ru/vopros-rektoru/
-17:31:12	Warning: 	File has moved from https://dgmu.ru/vopros-rektoru/ to https://dgmu.ru/vopros-rektoru-fgbou-vo-dgmu-minzdrava-rossii/
-17:31:13	Warning: 	Moved Permanently for https://dgmu.ru/privacy/
-17:31:13	Warning: 	File has moved from https://dgmu.ru/privacy/ to https://dgmu.ru/ob-universitete/zashhita-personalnyh-dannyh/
-17:31:17	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-Regular.otf
-17:31:17	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-Italic.otf
-17:31:18	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-Black.otf
-17:31:18	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-BlackItalic.otf
-17:31:24	Warning: 	Moved Permanently for https://dgmu.ru/?p=138936
-17:31:24	Warning: 	File has moved from https://dgmu.ru/?p=138936 to https://dgmu.ru/studentam/
-17:31:24	Warning: 	Moved Permanently for https://dgmu.ru/?p=138812
-17:31:24	Warning: 	File has moved from https://dgmu.ru/?p=138812 to https://dgmu.ru/priemnaya-kampaniya/
-17:31:26	Warning: 	Moved Permanently for https://dgmu.ru/?p=1748
-17:31:26	Warning: 	File has moved from https://dgmu.ru/?p=1748 to https://dgmu.ru/vypuskniku/
-17:31:28	Warning: 	Moved Permanently for https://dgmu.ru/?p=1752
-17:31:28	Warning: 	File has moved from https://dgmu.ru/?p=1752 to https://dgmu.ru/ob-universitete/
-17:31:30	Warning: 	Moved Permanently for https://dgmu.ru/sveden/document_old/
-17:31:30	Warning: 	File has moved from https://dgmu.ru/sveden/document_old/ to https://dgmu.ru/document_old/
-17:31:30	Error: 	"Not Found" (404) at link https://dgmu.ru/svedeniya-ob-obrazovatelnoj-organizatsii/struktura-i-organy-upravleniya-obrazovatelnoj-organizatsii/strukturnye-podrazdeleniya-organy-upravleniya/ (from https://dgmu.ru/ob-universitete/)
-17:31:30	Warning: 	Moved Permanently for https://dgmu.ru/profkom/
-17:31:30	Warning: 	File has moved from https://dgmu.ru/profkom/ to https://dgmu.ru/ob-universitete/profkom/
-17:31:30	Warning: 	Moved Permanently for https://dgmu.ru/gerb-flag-gimn/
-17:31:30	Warning: 	File has moved from https://dgmu.ru/gerb-flag-gimn/ to https://dgmu.ru/document_old/gerb-flag-gimn/
-17:31:30	Warning: 	Moved Permanently for https://dgmu.ru/istoriya/
-17:31:30	Warning: 	File has moved from https://dgmu.ru/istoriya/ to https://dgmu.ru/ob-universitete/istoriya/
-17:31:31	Warning: 	Moved Permanently for https://dgmu.ru/zashhita-personalnyh-dannyh/
-17:31:31	Warning: 	File has moved from https://dgmu.ru/zashhita-personalnyh-dannyh/ to https://dgmu.ru/ob-universitete/zashhita-personalnyh-dannyh/
-17:31:31	Warning: 	Moved Permanently for https://dgmu.ru/?p=1754
-17:31:31	Warning: 	File has moved from https://dgmu.ru/?p=1754 to https://dgmu.ru/kontakty/
-17:31:32	Warning: 	Moved Permanently for https://dgmu.ru/?p=111715
-17:31:32	Warning: 	File has moved from https://dgmu.ru/?p=111715 to https://dgmu.ru/dgi-v-gody-vov/
-17:31:33	Warning: 	Moved Permanently for https://dgmu.ru/?p=6340
-17:31:33	Warning: 	File has moved from https://dgmu.ru/?p=6340 to https://dgmu.ru/uchebnaya-deyatelnost/
-17:31:34	Warning: 	Moved Permanently for https://dgmu.ru/tsentralnyj-koordinatsionnyj-metodicheskij-sovet/
-17:31:34	Warning: 	File has moved from https://dgmu.ru/tsentralnyj-koordinatsionnyj-metodicheskij-sovet/ to https://dgmu.ru/uchebnaya-deyatelnost/tsentralnyj-koordinatsionnyj-metodicheskij-sovet/
-17:31:34	Warning: 	Moved Permanently for https://dgmu.ru/studentu-vne-ucheby-3/
-17:31:34	Warning: 	File has moved from https://dgmu.ru/studentu-vne-ucheby-3/ to https://dgmu.ru/studentu/studentu-vne-ucheby-3/
-17:31:34	Warning: 	Moved Permanently for https://dgmu.ru/dlya-studenta/
-17:31:34	Warning: 	File has moved from https://dgmu.ru/dlya-studenta/ to https://dgmu.ru/studentu/dlya-studenta/
-17:31:36	Warning: 	Moved Permanently for https://dgmu.ru/raspisanie-ekzamenov/
-17:31:36	Warning: 	File has moved from https://dgmu.ru/raspisanie-ekzamenov/ to https://dgmu.ru/studentu/raspisanie-ekzamenov/
-17:31:36	Warning: 	Moved Permanently for https://dgmu.ru/eto-dolzhen-znat-kazhdyj/
-17:31:36	Warning: 	File has moved from https://dgmu.ru/eto-dolzhen-znat-kazhdyj/ to https://dgmu.ru/studentu/eto-dolzhen-znat-kazhdyj/
-17:31:36	Warning: 	Moved Permanently for https://dgmu.ru/obedinennyj-sovet-obuchayushhihsya/
-17:31:36	Warning: 	File has moved from https://dgmu.ru/obedinennyj-sovet-obuchayushhihsya/ to https://dgmu.ru/studentu/obedinennyj-sovet-obuchayushhihsya/
-17:31:37	Warning: 	Moved Permanently for https://dgmu.ru/?p=1789
-17:31:37	Warning: 	File has moved from https://dgmu.ru/?p=1789 to https://dgmu.ru/lechebnaya-rabota/
-17:31:37	Warning: 	Moved Permanently for https://dgmu.ru/dogovory-s-lechebnymi-uchrezhdeniyami/
-17:31:37	Warning: 	File has moved from https://dgmu.ru/dogovory-s-lechebnymi-uchrezhdeniyami/ to https://dgmu.ru/lechebnaya-rabota/dogovory-s-lechebnymi-uchrezhdeniyami/
-17:31:38	Warning: 	Moved Permanently for https://dgmu.ru/o-glavnyh-spetsialistah-mz-rd/
-17:31:38	Warning: 	File has moved from https://dgmu.ru/o-glavnyh-spetsialistah-mz-rd/ to https://dgmu.ru/lechebnaya-rabota/o-glavnyh-spetsialistah-mz-rd/
-17:31:38	Warning: 	Moved Permanently for https://dgmu.ru/?p=6344
-17:31:38	Warning: 	File has moved from https://dgmu.ru/?p=6344 to https://dgmu.ru/vospitatelnaya-i-sotsialnaya-rabota/
-17:31:42	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2023/01/Sotrudniki-upravleniya-po-rabote-s-obuchayushhimisya-16.01.23-1024x576.jpeg (from https://dgmu.ru/vospitatelnaya-i-sotsialnaya-rabota/)
-17:32:06	Warning: 	Moved Permanently for https://dgmu.ru/?p=1734
-17:32:06	Warning: 	File has moved from https://dgmu.ru/?p=1734 to https://dgmu.ru/nauka/
-17:32:07	Warning: 	Moved Permanently for https://dgmu.ru/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/
-17:32:07	Warning: 	File has moved from https://dgmu.ru/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/ to https://dgmu.ru/nauka/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/
-17:32:07	Warning: 	Moved Permanently for https://dgmu.ru/dissertatsionnyj-sovet/
-17:32:07	Warning: 	File has moved from https://dgmu.ru/dissertatsionnyj-sovet/ to https://dgmu.ru/nauka/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/dissertatsionnyj-sovet/
-17:32:07	Warning: 	Moved Permanently for https://dgmu.ru/nii-ekologicheskoj-meditsiny/
-17:32:07	Warning: 	File has moved from https://dgmu.ru/nii-ekologicheskoj-meditsiny/ to https://dgmu.ru/nauka/nii-ekologicheskoj-meditsiny/
-17:32:08	Warning: 	Moved Permanently for https://dgmu.ru/novosti-v-meditsine/
-17:32:08	Warning: 	File has moved from https://dgmu.ru/novosti-v-meditsine/ to https://dgmu.ru/nauka/novosti-v-meditsine/
-17:32:09	Warning: 	Moved Permanently for https://dgmu.ru/?p=86733
-17:32:09	Warning: 	File has moved from https://dgmu.ru/?p=86733 to https://dgmu.ru/desyatiletie-nauki-i-tehnologij/
-17:32:10	Warning: 	Moved Permanently for https://dgmu.ru/?p=122390
-17:32:10	Warning: 	File has moved from https://dgmu.ru/?p=122390 to https://dgmu.ru/natsionalnye-proekty-rossii/
-17:32:10	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2025/08/2025_Natsionalnye-proekty-Rossii.jpg (66879 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2025/08/2025_Natsionalnye-proekty-Rossii.jpg
-17:32:11	Warning: 	Moved Permanently for https://dgmu.ru/?p=63597
-17:32:11	Warning: 	File has moved from https://dgmu.ru/?p=63597 to https://dgmu.ru/mezhdunarodnaya-deyatelnoct/
-17:32:17	Error: 	"Not Found" (404) at link https://dgmu.ru/firmy-partnery-informatiom-about-russain-educational-centre/ (from https://dgmu.ru/mezhdunarodnaya-deyatelnoct/)
-17:32:21	Warning: 	Moved Permanently for https://dgmu.ru/?p=1750
-17:32:21	Warning: 	File has moved from https://dgmu.ru/?p=1750 to https://dgmu.ru/vypuskniku/akkreditatsiya/
-17:32:27	Warning: 	Moved Permanently for https://dgmu.ru/?p=63601
-17:32:27	Warning: 	File has moved from https://dgmu.ru/?p=63601 to https://dgmu.ru/63601-2/
-17:32:27	Warning: 	Moved Permanently for https://dgmu.ru/?p=129245
-17:32:27	Warning: 	File has moved from https://dgmu.ru/?p=129245 to https://dgmu.ru/medmol/
-17:32:29	Warning: 	Moved Permanently for https://dgmu.ru/?p=6504
-17:32:29	Warning: 	File has moved from https://dgmu.ru/?p=6504 to https://dgmu.ru/protivodejstvie-ekstremizmu-i-terrorizmu/
-17:32:30	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2023/09/Antiterror_page-2023-1-scaled.jpg (538363 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2023/09/Antiterror_page-2023-1-scaled.jpg
-17:32:32	Warning: 	Moved Permanently for https://dgmu.ru/?p=6507
-17:32:32	Warning: 	File has moved from https://dgmu.ru/?p=6507 to https://dgmu.ru/protivodejstvie-korruptsii/
-17:32:34	Error: 	"Not Found" (404) at link https://dgmu.ru/plan-meropriyatij-po-obespecheniyu-bezopasnosti-pri-ustanovlenii-razlichnyh-urovnej-terroristicheskoj-opasnosti-na-obektah-fgbou-vo-dgmu-minzdrava-rossii/ (from https://dgmu.ru/protivodejstvie-korruptsii/)
-17:32:35	Warning: 	Moved Permanently for https://dgmu.ru/?p=27537
-17:32:35	Warning: 	File has moved from https://dgmu.ru/?p=27537 to https://dgmu.ru/inklyuzivnoe-obrazovanie/
-17:32:39	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2019/11/Dostupnaya-sreda-1-1.jpg (257826 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2019/11/Dostupnaya-sreda-1-1.jpg
-17:32:41	Warning: 	Moved Permanently for https://dgmu.ru/?p=26335
-17:32:41	Warning: 	File has moved from https://dgmu.ru/?p=26335 to https://dgmu.ru/vuz-zdorovyj-obraz-zhizni/
-17:32:45	Warning: 	Moved Permanently for https://dgmu.ru/?p=131192
-17:32:45	Warning: 	File has moved from https://dgmu.ru/?p=131192 to https://dgmu.ru/vopros-rektoru-fgbou-vo-dgmu-minzdrava-rossii/
-17:32:46	Warning: 	Moved Permanently for https://dgmu.ru/?p=78962
-17:32:46	Warning: 	File has moved from https://dgmu.ru/?p=78962 to https://dgmu.ru/chasto-zadavaemye-voprosy/
-17:32:47	Warning: 	Moved Permanently for https://dgmu.ru/?p=85048
-17:32:47	Warning: 	File has moved from https://dgmu.ru/?p=85048 to https://dgmu.ru/yubilej-fgbou-vo-dgmu-minzdrava-rossii/
-17:32:53	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2018/10/IMG_4439.jpg (41445 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2018/10/IMG_4439.jpg
-17:32:55	Warning: 	Moved Permanently for https://dgmu.ru/?p=1793
-17:32:55	Warning: 	File has moved from https://dgmu.ru/?p=1793 to https://dgmu.ru/nauchno-obrazovatelnyj-meditsinskij-klaster-severo-kavkazskogo-federalnogo-okruga-severo-kavkazskij/klaster/
-17:32:55	Warning: 	Moved Permanently for https://dgmu.ru/?p=138497
-17:32:55	Warning: 	File has moved from https://dgmu.ru/?p=138497 to https://dgmu.ru/news/dgmu-stal-laureatom-i-stepeni-premii-medobr-navigator-na-kongresse-rosmedobr-2026/
-17:32:56	Warning: 	Moved Permanently for https://dgmu.ru/?p=137349
-17:32:56	Warning: 	File has moved from https://dgmu.ru/?p=137349 to https://dgmu.ru/news/dgmu-predstavil-kulturu-chechenskogo-naroda-na-molodezhnom-etnofestivale-nasledie/
-17:32:59	Warning: 	Moved Permanently for https://dgmu.ru/?p=83155
-17:32:59	Warning: 	File has moved from https://dgmu.ru/?p=83155 to https://dgmu.ru/news/dobro-pozhalovat-studentov-dagestanskogo-gosudarstvennogo-meditsinskogo-universiteta-posvyatili-v-pervokursniki/
-17:33:03	Warning: 	Moved Permanently for https://dgmu.ru/?p=138938
-17:33:03	Warning: 	File has moved from https://dgmu.ru/?p=138938 to https://dgmu.ru/programmy-spetsialiteta/
-17:33:06	Warning: 	Moved Permanently for https://dgmu.ru/?p=6043
-17:33:06	Warning: 	File has moved from https://dgmu.ru/?p=6043 to https://dgmu.ru/vypuskniku/upravlenie-doktorantury-aspirantury-ordinatury-i-internatury-3/
-17:33:07	Warning: 	Moved Permanently for https://dgmu.ru/prikazy-normativnye-dokumenty/
-17:33:07	Warning: 	File has moved from https://dgmu.ru/prikazy-normativnye-dokumenty/ to https://dgmu.ru/vypuskniku/upravlenie-doktorantury-aspirantury-ordinatury-i-internatury-3/prikazy-normativnye-dokumenty/
-17:33:11	Warning: 	Moved Permanently for https://dgmu.ru/?p=139620
-17:33:11	Warning: 	File has moved from https://dgmu.ru/?p=139620 to https://dgmu.ru/news/rektor-dgmu-vstretilsya-s-pobeditelyami-i-prizyorami-olimpiad-i-ih-nauchnymi-nastavnikami/
-17:33:14	Warning: 	Moved Permanently for https://dgmu.ru/?p=139613
-17:33:14	Warning: 	File has moved from https://dgmu.ru/?p=139613 to https://dgmu.ru/news/predstavitelnitsa-dgmu-prinyala-uchastie-v-iii-sezde-soveta-obuchayushhihsya-pri-minobrnauki-rossii/
-17:33:17	Warning: 	Moved Permanently for https://dgmu.ru/?p=139575
-17:33:17	Warning: 	File has moved from https://dgmu.ru/?p=139575 to https://dgmu.ru/news/studenty-dgmu-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-samarkande/
-17:33:20	Warning: 	Moved Permanently for https://dgmu.ru/?p=139562
-17:33:20	Warning: 	File has moved from https://dgmu.ru/?p=139562 to https://dgmu.ru/news/studenty-dgmu-stali-prizyorami-i-mezhregionalnoj-olimpiady-po-patologicheskoj-anatomii-onkomorfologiya/
-17:33:23	Warning: 	Moved Permanently for https://dgmu.ru/?p=139557
-17:33:23	Warning: 	File has moved from https://dgmu.ru/?p=139557 to https://dgmu.ru/news/dgmu-na-xiii-vserossijskom-sezde-travmatologov-i-ortopedov/
-17:33:23	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-1-.jpg (311007 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-1-.jpg
-17:33:23	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-2-.jpg (104880 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-2-.jpg
-17:33:24	Warning: 	Moved Permanently for https://dgmu.ru/?p=139571
-17:33:24	Warning: 	File has moved from https://dgmu.ru/?p=139571 to https://dgmu.ru/news/predstavitel-dgmu-prinyal-uchastie-v-kongresse-po-razvitiyu-studencheskogo-sporta-v-sankt-peterburge/
-17:33:25	Warning: 	Moved Permanently for https://dgmu.ru/?p=139537
-17:33:25	Warning: 	File has moved from https://dgmu.ru/?p=139537 to https://dgmu.ru/news/studenty-dgmu-serebryanye-prizyory-pirogovskoj-multiprofilnoj-olimpiady-po-operativnoj-tehnike-i-klinicheskoj-anatomii/
-17:33:30	Warning: 	Moved Permanently for https://dgmu.ru/?p=139493
-17:33:30	Warning: 	File has moved from https://dgmu.ru/?p=139493 to https://dgmu.ru/news/v-dgmu-sostoyalas-olimpiada-po-propedevtike-vnutrennih-boleznej-sredi-studentov-pediatricheskogo-fakulteta/
-17:33:34	Warning: 	Moved Permanently for https://dgmu.ru/?p=139484
-17:33:34	Warning: 	File has moved from https://dgmu.ru/?p=139484 to https://dgmu.ru/news/v-dgmu-proshla-olimpiada-po-propedevtike-vnutrennih-boleznej-dlya-studentov-lechebnogo-fakulteta/
-17:33:37	Warning: 	Moved Permanently for https://dgmu.ru/?p=139476
-17:33:37	Warning: 	File has moved from https://dgmu.ru/?p=139476 to https://dgmu.ru/news/iskusstvennyj-intellekt-menyaet-meditsinu-vstrecha-dlya-budushhih-vrachej/
-17:33:39	Warning: 	Moved Permanently for https://dgmu.ru/?p=139467
-17:33:39	Warning: 	File has moved from https://dgmu.ru/?p=139467 to https://dgmu.ru/news/endodontiya-trebuet-yuvelirnoj-tochnosti-v-dgmu-proshyol-ocherednoj-dialog-na-ravnyh/
-17:33:41	Warning: 	Moved Permanently for https://dgmu.ru/?p=139391
-17:33:41	Warning: 	File has moved from https://dgmu.ru/?p=139391 to https://dgmu.ru/news/12-dekabrya-den-konstitutsii-rossijskoj-federatsii/
-17:33:42	Warning: 	Moved Permanently for https://dgmu.ru/?p=139426
-17:33:42	Warning: 	File has moved from https://dgmu.ru/?p=139426 to https://dgmu.ru/news/v-dgmu-sostoyalsya-etnicheskij-konkurs-goryanka/
-17:33:45	Warning: 	Moved Permanently for https://dgmu.ru/?p=139456
-17:33:45	Warning: 	File has moved from https://dgmu.ru/?p=139456 to https://dgmu.ru/news/rektor-dgmu-pozdravil-meditsinskij-kolledzh-imeni-r-p-askerhanova-so-100-letiem/
-17:33:46	Warning: 	Moved Permanently for https://dgmu.ru/?p=139410
-17:33:46	Warning: 	File has moved from https://dgmu.ru/?p=139410 to https://dgmu.ru/news/uchebno-vospitatelnaya-konferentsiya-posvyashhennaya-dnyu-geroev-otechestva/
-17:33:47	Warning: 	Moved Permanently for https://dgmu.ru/?p=139398
-17:33:47	Warning: 	File has moved from https://dgmu.ru/?p=139398 to https://dgmu.ru/news/konkurs-prezentatsij-klinicheskih-sluchaev-posvyashhennyj-pamyati-professora-a-sh-hasaeva/
-17:33:49	Warning: 	Moved Permanently for https://dgmu.ru/?p=139379
-17:33:49	Warning: 	File has moved from https://dgmu.ru/?p=139379 to https://dgmu.ru/news/v-dgmu-obsudili-sovremennye-podhody-k-diagnostike-i-lecheniyu-serdechno-sosudistyh-zabolevanij/
-17:33:51	Warning: 	Moved Permanently for https://dgmu.ru/?p=139374
-17:33:51	Warning: 	File has moved from https://dgmu.ru/?p=139374 to https://dgmu.ru/news/podgotovka-meditsinskih-kadrov-i-dostupnost-zdravoohraneniya-po-itogam-pryamoj-linii-prezidenta-rossii/
-17:33:52	Warning: 	Moved Permanently for https://dgmu.ru/?p=139371
-17:33:52	Warning: 	File has moved from https://dgmu.ru/?p=139371 to https://dgmu.ru/news/pamyati-abdulhalima-zugairovicha-magomedova/
-17:33:53	Warning: 	Moved Permanently for https://dgmu.ru/?p=139416
-17:33:53	Warning: 	File has moved from https://dgmu.ru/?p=139416 to https://dgmu.ru/news/istoriya-odnogo-shansa-v-dgmu-proshla-vstrecha-posvyashhyonnaya-donorstvu-kostnogo-mozga/
-17:33:55	Warning: 	Moved Permanently for https://dgmu.ru/?p=139339
-17:33:55	Warning: 	File has moved from https://dgmu.ru/?p=139339 to https://dgmu.ru/news/kollektiv-dgmu-sledit-za-pryamoj-liniej-prezidenta-rossii/
-17:33:57	Warning: 	Moved Permanently for https://dgmu.ru/?p=139331
-17:33:57	Warning: 	File has moved from https://dgmu.ru/?p=139331 to https://dgmu.ru/news/glava-dagestana-vruchil-nagrady-studentam-dgmu-stipendiatam-prezidenta-i-pravitelstva-rossii/
-17:33:59	Warning: 	Moved Permanently for https://dgmu.ru/?p=82625
-17:33:59	Warning: 	File has moved from https://dgmu.ru/?p=82625 to https://dgmu.ru/articles/dgmu-obyavlyaet-vybory-na-zameshhenie-sleduyushhih-dolzhnostej-po-srochnomu-trudovomu-dogovoru-2/
-17:34:00	Warning: 	Moved Permanently for https://dgmu.ru/?p=139394
-17:34:00	Warning: 	File has moved from https://dgmu.ru/?p=139394 to https://dgmu.ru/articles/vnutrivuzovskaya-olimpiada-po-obshhestvennomu-zdorovyu-i-zdravoohraneniyu/
-17:34:01	Warning: 	Moved Permanently for https://dgmu.ru/?p=139353
-17:34:01	Warning: 	File has moved from https://dgmu.ru/?p=139353 to https://dgmu.ru/articles/nachalsya-priem-dokumentov-po-rezultatam-effektivnogo-kontrakta-za-2026-god/
-17:34:01	Warning: 	Moved Permanently for https://dgmu.ru/?p=49617
-17:34:01	Warning: 	File has moved from https://dgmu.ru/?p=49617 to https://dgmu.ru/articles/testovyj-dostup-na-ebs-ipr-books/
-17:34:02	Warning: 	Moved Permanently for https://dgmu.ru/?p=139307
-17:34:02	Warning: 	File has moved from https://dgmu.ru/?p=139307 to https://dgmu.ru/articles/v-nauchnoj-biblioteke-dgmu-otkrylas-knizhnaya-vystavka-shedevry-zhivopisi/
-17:34:03	Warning: 	Moved Permanently for https://dgmu.ru/?p=18023
-17:34:03	Warning: 	File has moved from https://dgmu.ru/?p=18023 to https://dgmu.ru/articles/obyavlenie-2/
-17:34:04	Warning: 	Moved Permanently for https://dgmu.ru/?p=14286
-17:34:04	Warning: 	File has moved from https://dgmu.ru/?p=14286 to https://dgmu.ru/articles/nauchno-obrazovatelnyj-forum-molodyh-uchenyh-edinstvo-projdet-v-dgmu/
-17:34:05	Warning: 	Moved Permanently for https://dgmu.ru/?p=139035
-17:34:05	Warning: 	File has moved from https://dgmu.ru/?p=139035 to https://dgmu.ru/articles/v-ya-vserossijskaya-konferentsiya-ted-medical/
-17:34:05	Warning: 	Moved Permanently for https://dgmu.ru/?p=137353
-17:34:05	Warning: 	File has moved from https://dgmu.ru/?p=137353 to https://dgmu.ru/events/
-17:34:10	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2016/12/img_0499-2.jpg (149274 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2016/12/img_0499-2.jpg
-17:34:11	Warning: 	Moved Permanently for https://dgmu.ru/?p=2071
-17:34:11	Warning: 	File has moved from https://dgmu.ru/?p=2071 to https://dgmu.ru/podgotovitelnye-kursy/
-17:34:13	Warning: 	Moved Permanently for https://dgmu.ru/?p=1744
-17:34:13	Warning: 	File has moved from https://dgmu.ru/?p=1744 to https://dgmu.ru/studentu/
-17:34:13	Warning: 	Moved Permanently for https://dgmu.ru/sveden/grants_old/
-17:34:13	Warning: 	File has moved from https://dgmu.ru/sveden/grants_old/ to https://dgmu.ru/grants_old/
-17:34:14	Error: 	"Not Found" (404) at link https://dgmu.ru/kachestvo-obrazovaniya/ (from https://dgmu.ru/studentu/)
+20:25:58	Warning: 	* security warning: maximum bandwidth limited to 10000000 to avoid server overload
+20:26:19	Error: 	"Connect Error" (-4) after 2 retries at link https://dgmu.ru/robots.txt (from primary/primary)
+20:26:19	Info: 	Retry after error -4 (Connect Error) at link https://dgmu.ru/ (from primary/primary)
+20:26:19	Info: 	Retry after error -4 (Connect Error) at link https://dgmu.ru/svedeniya-o-predstoyashhih-zashhitah/ (from primary/primary)
+20:27:23	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-7-.jpeg (209579 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-7-.jpeg
+20:30:21	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/themes/dgmu-final/assets/img/hero-building.jpg (71030 bytes), matching the cached size: https://dgmu.ru/wp-content/themes/dgmu-final/assets/img/hero-building.jpg
+20:30:24	Warning: 	Moved Permanently for https://dgmu.ru/sotrudnikam/
+20:30:24	Warning: 	File has moved from https://dgmu.ru/sotrudnikam/ to https://dgmu.ru/articles/sotrudnikam-fgbou-vo-dgmu-minzdrava-rossii-v-tselyah-bezopasnosti-pri-uchashhennyh-sluchayah-telefonnogo-moshennichestva/
+20:31:44	Warning: 	Moved Permanently for https://dgmu.ru/management/
+20:31:44	Warning: 	File has moved from https://dgmu.ru/management/ to https://dgmu.ru/sveden/managers/
+20:31:45	Warning: 	Moved Permanently for https://dgmu.ru/structure/
+20:31:45	Warning: 	File has moved from https://dgmu.ru/structure/ to https://dgmu.ru/sveden/struct/
+20:31:47	Warning: 	Moved Permanently for https://dgmu.ru/documents/
+20:31:47	Warning: 	File has moved from https://dgmu.ru/documents/ to https://dgmu.ru/lokalnye-normativnye-akty/
+20:31:47	Warning: 	Moved Permanently for https://dgmu.ru/abitur/
+20:31:47	Warning: 	File has moved from https://dgmu.ru/abitur/ to https://dgmu.ru/priemnaya-kampaniya/
+20:31:48	Warning: 	Moved Permanently for https://dgmu.ru/faculties/
+20:31:48	Warning: 	File has moved from https://dgmu.ru/faculties/ to https://dgmu.ru/fakultety/
+20:31:49	Warning: 	Moved Permanently for https://dgmu.ru/faq/
+20:31:49	Warning: 	File has moved from https://dgmu.ru/faq/ to https://dgmu.ru/chasto-zadavaemye-voprosy/
+20:31:50	Warning: 	Moved Permanently for https://dgmu.ru/schedule/
+20:31:50	Warning: 	File has moved from https://dgmu.ru/schedule/ to https://dgmu.ru/studentu/raspisanie-zanyatij/
+20:32:20	Warning: 	Moved Permanently for https://dgmu.ru/library/
+20:32:20	Warning: 	File has moved from https://dgmu.ru/library/ to https://dgmu.ru/biblioteka/
+20:32:21	Warning: 	Moved Permanently for https://dgmu.ru/departments/
+20:32:21	Warning: 	File has moved from https://dgmu.ru/departments/ to https://dgmu.ru/kafedry-2/
+20:32:21	Warning: 	Moved Permanently for https://dgmu.ru/science/
+20:32:21	Warning: 	File has moved from https://dgmu.ru/science/ to https://dgmu.ru/nauka/
+20:32:22	Warning: 	Moved Permanently for https://dgmu.ru/vakansii/
+20:32:22	Warning: 	File has moved from https://dgmu.ru/vakansii/ to https://dgmu.ru/articles/vakansii-dlya-trudoustrojstva-vypusknikov-fgbou-vo-dgmu/
+20:32:22	Warning: 	Moved Permanently for https://dgmu.ru/vopros-rektoru/
+20:32:22	Warning: 	File has moved from https://dgmu.ru/vopros-rektoru/ to https://dgmu.ru/vopros-rektoru-fgbou-vo-dgmu-minzdrava-rossii/
+20:32:22	Warning: 	Moved Permanently for https://dgmu.ru/privacy/
+20:32:22	Warning: 	File has moved from https://dgmu.ru/privacy/ to https://dgmu.ru/ob-universitete/zashhita-personalnyh-dannyh/
+20:33:04	Info: 	Retry after error -4 (Connect Error) at link https://dgmu.ru/wp-content/uploads/2026/04/Vypiska-iz-prot.7.Data-razmeshheniya-20-aprelya-2026-g.Damadaeva-.pdf (from https://dgmu.ru/svedeniya-o-predstoyashhih-zashhitah/)
+20:33:04	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2025/08/2025_Natsionalnye-proekty-Rossii.jpg (66879 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2025/08/2025_Natsionalnye-proekty-Rossii.jpg
+20:33:04	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-Regular.otf
+20:33:05	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-Italic.otf
+20:33:07	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-Black.otf
+20:33:07	Warning: 	File not parsed, looks like binary: https://dgmu.ru/wp-content/themes/dgmu-final/assets/fonts/font-test/Montserrat-BlackItalic.otf
+20:33:27	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2023/09/Antiterror_page-2023-1-scaled.jpg (538363 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2023/09/Antiterror_page-2023-1-scaled.jpg
+20:33:39	Warning: 	Moved Permanently for https://dgmu.ru/sveden/document_old/
+20:33:39	Warning: 	File has moved from https://dgmu.ru/sveden/document_old/ to https://dgmu.ru/document_old/
+20:33:39	Error: 	"Not Found" (404) at link https://dgmu.ru/svedeniya-ob-obrazovatelnoj-organizatsii/struktura-i-organy-upravleniya-obrazovatelnoj-organizatsii/strukturnye-podrazdeleniya-organy-upravleniya/ (from https://dgmu.ru/ob-universitete/)
+20:33:39	Warning: 	Moved Permanently for https://dgmu.ru/profkom/
+20:33:39	Warning: 	File has moved from https://dgmu.ru/profkom/ to https://dgmu.ru/ob-universitete/profkom/
+20:33:39	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2019/11/Dostupnaya-sreda-1-1.jpg (257826 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2019/11/Dostupnaya-sreda-1-1.jpg
+20:33:40	Warning: 	Moved Permanently for https://dgmu.ru/gerb-flag-gimn/
+20:33:40	Warning: 	File has moved from https://dgmu.ru/gerb-flag-gimn/ to https://dgmu.ru/document_old/gerb-flag-gimn/
+20:33:40	Warning: 	Moved Permanently for https://dgmu.ru/istoriya/
+20:33:40	Warning: 	File has moved from https://dgmu.ru/istoriya/ to https://dgmu.ru/ob-universitete/istoriya/
+20:33:40	Warning: 	Moved Permanently for https://dgmu.ru/zashhita-personalnyh-dannyh/
+20:33:40	Warning: 	File has moved from https://dgmu.ru/zashhita-personalnyh-dannyh/ to https://dgmu.ru/ob-universitete/zashhita-personalnyh-dannyh/
+20:33:41	Warning: 	Moved Permanently for https://dgmu.ru/tsentralnyj-koordinatsionnyj-metodicheskij-sovet/
+20:33:41	Warning: 	File has moved from https://dgmu.ru/tsentralnyj-koordinatsionnyj-metodicheskij-sovet/ to https://dgmu.ru/uchebnaya-deyatelnost/tsentralnyj-koordinatsionnyj-metodicheskij-sovet/
+20:33:41	Warning: 	Moved Permanently for https://dgmu.ru/studentu-vne-ucheby-3/
+20:33:41	Warning: 	File has moved from https://dgmu.ru/studentu-vne-ucheby-3/ to https://dgmu.ru/studentu/studentu-vne-ucheby-3/
+20:33:42	Warning: 	Moved Permanently for https://dgmu.ru/dlya-studenta/
+20:33:42	Warning: 	File has moved from https://dgmu.ru/dlya-studenta/ to https://dgmu.ru/studentu/dlya-studenta/
+20:33:44	Warning: 	Moved Permanently for https://dgmu.ru/raspisanie-ekzamenov/
+20:33:44	Warning: 	File has moved from https://dgmu.ru/raspisanie-ekzamenov/ to https://dgmu.ru/studentu/raspisanie-ekzamenov/
+20:33:45	Warning: 	Moved Permanently for https://dgmu.ru/eto-dolzhen-znat-kazhdyj/
+20:33:45	Warning: 	File has moved from https://dgmu.ru/eto-dolzhen-znat-kazhdyj/ to https://dgmu.ru/studentu/eto-dolzhen-znat-kazhdyj/
+20:33:46	Warning: 	Moved Permanently for https://dgmu.ru/obedinennyj-sovet-obuchayushhihsya/
+20:33:46	Warning: 	File has moved from https://dgmu.ru/obedinennyj-sovet-obuchayushhihsya/ to https://dgmu.ru/studentu/obedinennyj-sovet-obuchayushhihsya/
+20:33:47	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2019/03/SHablon-otcheta-o-samoobsledovanii-fakulteta-DGMU.doc (from https://dgmu.ru/uchebnaya-deyatelnost/)
+20:33:48	Warning: 	Moved Permanently for https://dgmu.ru/dogovory-s-lechebnymi-uchrezhdeniyami/
+20:33:48	Warning: 	File has moved from https://dgmu.ru/dogovory-s-lechebnymi-uchrezhdeniyami/ to https://dgmu.ru/lechebnaya-rabota/dogovory-s-lechebnymi-uchrezhdeniyami/
+20:33:48	Warning: 	Moved Permanently for https://dgmu.ru/o-glavnyh-spetsialistah-mz-rd/
+20:33:48	Warning: 	File has moved from https://dgmu.ru/o-glavnyh-spetsialistah-mz-rd/ to https://dgmu.ru/lechebnaya-rabota/o-glavnyh-spetsialistah-mz-rd/
+20:33:49	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2018/10/IMG_4439.jpg (41445 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2018/10/IMG_4439.jpg
+20:33:52	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2023/01/Sotrudniki-upravleniya-po-rabote-s-obuchayushhimisya-16.01.23-1024x576.jpeg (from https://dgmu.ru/vospitatelnaya-i-sotsialnaya-rabota/)
+20:33:54	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2024/12/Polozhenie-o-sluzhbe-mediatsii-DGMU-2024.pdf (from https://dgmu.ru/vospitatelnaya-i-sotsialnaya-rabota/)
+20:34:11	Warning: 	Moved Permanently for https://dgmu.ru/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/
+20:34:11	Warning: 	File has moved from https://dgmu.ru/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/ to https://dgmu.ru/nauka/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/
+20:34:11	Warning: 	Moved Permanently for https://dgmu.ru/dissertatsionnyj-sovet/
+20:34:11	Warning: 	File has moved from https://dgmu.ru/dissertatsionnyj-sovet/ to https://dgmu.ru/nauka/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/dissertatsionnyj-sovet/
+20:34:12	Warning: 	Moved Permanently for https://dgmu.ru/nii-ekologicheskoj-meditsiny/
+20:34:12	Warning: 	File has moved from https://dgmu.ru/nii-ekologicheskoj-meditsiny/ to https://dgmu.ru/nauka/nii-ekologicheskoj-meditsiny/
+20:34:12	Warning: 	Moved Permanently for https://dgmu.ru/novosti-v-meditsine/
+20:34:12	Warning: 	File has moved from https://dgmu.ru/novosti-v-meditsine/ to https://dgmu.ru/nauka/novosti-v-meditsine/
+20:34:13	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-6-.jpeg (169398 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-6-.jpeg
+20:34:13	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-5-.jpeg (93634 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-5-.jpeg
+20:34:13	Info: 	Retry after error -4 (Connect Error) at link https://dgmu.ru/wp-content/uploads/2025/12/x2025-glavnoe-foto-na-vkladku-mezhd-deyatelnost.jpeg.pagespeed.ic.CYmPTtzuzp.jpg (from https://dgmu.ru/mezhdunarodnaya-deyatelnoct/)
+20:34:14	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-10-.jpeg (159943 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/12-2026-Studenty-DGMU-zavoevali-prizovye-mesta-na-mezhdunarodnoj-olimpiade-v-Samarkande-10-.jpeg
+20:34:15	Error: 	"Not Found" (404) at link https://dgmu.ru/firmy-partnery-informatiom-about-russain-educational-centre/ (from https://dgmu.ru/mezhdunarodnaya-deyatelnoct/)
+20:34:16	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-2-.jpg (104880 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-2-.jpg
+20:34:17	Info: 	Kept existing file D:/web/site/dgmu/dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-1-.jpg (311007 bytes), matching the cached size: https://dgmu.ru/wp-content/uploads/2026/12/2026-12-DGMU-na-XIII-Vserossijskom-sezde-travmatologov-i-ortopedov-1-.jpg
+20:34:19	Error: 	"File too big" (-7) at link https://dgmu.ru/wp-content/uploads/2023/11/Polozhenie-ob-elektronnoj-informatsionno-obrazovatelnoj-srede-FGBOU-VO-DGMU-MZ-RF-2023-g.pdf (from https://dgmu.ru/63601-2/)
+20:34:20	Error: 	"File too big" (-7) at link https://dgmu.ru/wp-content/uploads/2025/04/Algoritmy-dejstvij-pri-sovershenii-ugroze-soversheniya-prestupleniya-2025.pdf (from https://dgmu.ru/protivodejstvie-ekstremizmu-i-terrorizmu/)
+20:34:20	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2025/01/Plan-meropriyatij-po-profilaktike-terrorizma-i-ekstremizma-napravlen-na-profilaktiku-ekstremizma-i-terrorizma-DGMU-2025-2026-uch.g.pdf (from https://dgmu.ru/protivodejstvie-ekstremizmu-i-terrorizmu/)
+20:34:20	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2024/06/Plan-meropriyatij-po-profilaktike-ideologii-terrorizma-i-ekstremizma-v-DGMU-na-20232024-gg.pdf (from https://dgmu.ru/protivodejstvie-ekstremizmu-i-terrorizmu/)
+20:34:20	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2017/01/Spisok-filmov-antiterroristicheskoj-napravlennosti-a-takzhe-filmov-formiruyushhih-uvazhitelnoe-otnoshenie.pdf (from https://dgmu.ru/protivodejstvie-ekstremizmu-i-terrorizmu/)
+20:34:21	Error: 	"Not Found" (404) at link https://dgmu.ru/files/persdan_terror/ГРАЖДАНЕ ПРТИВ ТЕРРОРИЗМА.docx (from https://dgmu.ru/protivodejstvie-ekstremizmu-i-terrorizmu/)
+20:34:21	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2017/01/ZACHETNAYA-KNIZHKA-BEZ-VZYATOK.doc (from https://dgmu.ru/protivodejstvie-korruptsii/)
+20:34:22	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2017/01/Konventsiya-Organizatsii-Obedinennyh-Natsij-protiv-korruptsii.docx (from https://dgmu.ru/protivodejstvie-korruptsii/)
+20:34:22	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2022/03/Instruktsiya-po-antiterroristicheskoj-bezopasnosti-i-zashhite-sotrudnikov-v-FGBOU-VO-DGMU-Minzdrava-Rossii_2022_compressed.pdf (from https://dgmu.ru/protivodejstvie-korruptsii/)
+20:34:22	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2023/07/Plan-meropriyatij-po-profilaktike-ideologii-terrorizma-i-ekstremizma-na-2022-2023-gg.pdf (from https://dgmu.ru/protivodejstvie-korruptsii/)
+20:34:23	Error: 	"Not Found" (404) at link https://dgmu.ru/plan-meropriyatij-po-obespecheniyu-bezopasnosti-pri-ustanovlenii-razlichnyh-urovnej-terroristicheskoj-opasnosti-na-obektah-fgbou-vo-dgmu-minzdrava-rossii/ (from https://dgmu.ru/protivodejstvie-korruptsii/)
+20:34:32	Warning: 	Moved Permanently for https://dgmu.ru/sveden/grants_old/
+20:34:32	Warning: 	File has moved from https://dgmu.ru/sveden/grants_old/ to https://dgmu.ru/grants_old/
+20:34:32	Error: 	"Not Found" (404) at link https://dgmu.ru/kachestvo-obrazovaniya/ (from https://dgmu.ru/studentu/)
+20:34:35	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2024/07/2024-Prikaz-o-sozdanii-komissii-dlya-provedeniya-promezh-j-attestatsii-ordinatorov-.pdf (from https://dgmu.ru/vypuskniku/upravlenie-doktorantury-aspirantury-ordinatury-i-internatury-3/)
+20:34:36	Warning: 	Moved Permanently for https://dgmu.ru/prikazy-normativnye-dokumenty/
+20:34:36	Warning: 	File has moved from https://dgmu.ru/prikazy-normativnye-dokumenty/ to https://dgmu.ru/vypuskniku/upravlenie-doktorantury-aspirantury-ordinatury-i-internatury-3/prikazy-normativnye-dokumenty/
+20:34:36	Error: 	"Not Found" (404) at link https://dgmu.ru/wp-content/uploads/2024/12/FGT-Aspirantura-2021g-951.pdf (from https://dgmu.ru/vypuskniku/upravlenie-doktorantury-aspirantury-ordinatury-i-internatury-3/)
 
-HTTrack Website Copier/3.52-0 mirror complete in 3 minutes 59 seconds : 1114 links scanned, 1013 files written (121194413 bytes overall), 512 files updated [19753521 bytes received at 82650 bytes/sec], 20357736 bytes transferred using HTTP compression in 417 files, ratio 23%, 49.0 requests per connection
-(5 errors, 195 warnings, 12 messages)
+HTTrack Website Copier/3.52-0 mirror complete in 8 minutes 51 seconds : 1264 links scanned, 1207 files written (335800890 bytes overall), 734 files updated [237525731 bytes received at 447317 bytes/sec], 225284064 bytes transferred using HTTP compression in 563 files, ratio 89%, 28.9 requests per connection
+(20 errors, 71 warnings, 15 messages)
