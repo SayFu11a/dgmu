@@ -25,8 +25,8 @@
       "destination": "/dgmu.ru/"
     },
     {
-      "source": "/:path*",
-      "destination": "/dgmu.ru/:path*"
+      "source": "/(.*)",
+      "destination": "/dgmu.ru/$1"
     }
   ]
 }
