@@ -1,4 +1,5 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
@@ -17,11 +18,11 @@
           "key": "s"
         }
       ],
-      "destination": "/dgmu.ru/search.html"
+      "destination": "/dgmu.ru/search"
     },
     {
       "source": "/",
-      "destination": "/dgmu.ru/index.html"
+      "destination": "/dgmu.ru/"
     },
     {
       "source": "/:path*",
