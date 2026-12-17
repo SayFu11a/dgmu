@@ -1,0 +1,10 @@
+{
+  "name": "dgmu-static-mirror",
+  "private": true,
+  "scripts": {
+    "search:build": "node scripts/build-search.cjs"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
+  }
+}
