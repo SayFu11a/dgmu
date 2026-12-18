@@ -67,7 +67,7 @@ if (!fs.existsSync(searchScript)) {
 }
 let searchJs = fs.readFileSync(searchScript, 'utf8');
 const oldResultLink = 'link.href = new URL(item.url, siteRoot).href;';
-const newResultLink = `const resultUrl = item.url.startsWith('/') ? item.url.slice(1) : item.url;\n          link.href = new URL(resultUrl, siteRoot).href;`;
+const newResultLink = `let resultUrl = item.url;\n          if (resultUrl.startsWith('/dgmu/')) resultUrl = resultUrl.slice('/dgmu/'.length);\n          else if (resultUrl.startsWith('dgmu/')) resultUrl = resultUrl.slice('dgmu/'.length);\n          else if (resultUrl.startsWith('/')) resultUrl = resultUrl.slice(1);\n          link.href = new URL(resultUrl, siteRoot).href;`;
 if (!searchJs.includes(oldResultLink)) {
   throw new Error('Could not find Pagefind result-link code in local-search.js');
 }
