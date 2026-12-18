@@ -56,6 +56,22 @@ for (const file of htmlFiles(outputDir)) {
     return `src=${quote}${basePath}/local-search.js${quote}`;
   });
 
+  html = html.replace(/\bhref=(["'])([^"'#?]*?)index\.html([?#][^"']*)?\1/gi,
+    (match, quote, prefix, tail = '') => {
+      if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(prefix)) return match;
+      if (prefix !== '' && !prefix.endsWith('/')) return match;
+      return `href=${quote}${prefix || './'}${tail}${quote}`;
+    });
+
+  // Old mirror redirects use a meta refresh instead of an anchor; normalize
+  // those local targets too so the broad index.html check only sees external links.
+  html = html.replace(/\b(URL=)([^"'?#]*?)index\.html([?#][^"']*)?/gi,
+    (match, directive, prefix, tail = '') => {
+      if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(prefix)) return match;
+      if (prefix !== '' && !prefix.endsWith('/')) return match;
+      return `${directive}${prefix || './'}${tail}`;
+    });
+
   fs.writeFileSync(file, html);
 }
 
@@ -67,7 +83,7 @@ if (!fs.existsSync(searchScript)) {
 }
 let searchJs = fs.readFileSync(searchScript, 'utf8');
 const oldResultLink = 'link.href = new URL(item.url, siteRoot).href;';
-const newResultLink = `let resultUrl = item.url;\n          if (resultUrl.startsWith('/dgmu/')) resultUrl = resultUrl.slice('/dgmu/'.length);\n          else if (resultUrl.startsWith('dgmu/')) resultUrl = resultUrl.slice('dgmu/'.length);\n          else if (resultUrl.startsWith('/')) resultUrl = resultUrl.slice(1);\n          link.href = new URL(resultUrl, siteRoot).href;`;
+const newResultLink = `let resultUrl = item.url;\n          if (resultUrl.startsWith('/dgmu/')) resultUrl = resultUrl.slice('/dgmu/'.length);\n          else if (resultUrl.startsWith('dgmu/')) resultUrl = resultUrl.slice('dgmu/'.length);\n          else if (resultUrl.startsWith('/')) resultUrl = resultUrl.slice(1);\n          if (resultUrl === 'index.html' || resultUrl.endsWith('/index.html'))\n            resultUrl = resultUrl.slice(0, -'index.html'.length);\n          link.href = new URL(resultUrl, siteRoot).href;`;
 if (!searchJs.includes(oldResultLink)) {
   throw new Error('Could not find Pagefind result-link code in local-search.js');
 }
