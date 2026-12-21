@@ -1,0 +1,58 @@
+dgmu.ru mirror link audit
+HTML files scanned: 321
+CSS/JS/JSON files scanned: 52
+Unique normalized URLs: 5724
+Occurrences: 15668
+
+By kind (unique URLs):
+  asset: 20
+  document: 3569
+  image: 841
+  media: 1
+  page: 1293
+
+By role (occurrences):
+  meta: 611
+  navigation: 8742
+  resource: 6315
+
+By status (unique URLs):
+  missing: 4902
+  present: 62
+  unknown: 760
+
+URLs to download: 4810
+
+Top 20 source pages by target-link occurrences:
+  6878	dgmu.ru/sveden/education/index.html
+  262	dgmu.ru/sveden/struct/index.html
+  166	dgmu.ru/arhiv-akkreditatsij-spetsialistov/index.html
+  138	dgmu.ru/lokalnye-normativnye-akty/index.html
+  133	dgmu.ru/fakultety/lechebnyj-fakultet/index.html
+  111	dgmu.ru/fakultety/stomatologicheskij-fakultet-3/index.html
+  103	dgmu.ru/simulyatsionnyj-akkreditatsionnyj-tsentr/index.html
+  102	dgmu.ru/kafedry-2/index.html
+  100	dgmu.ru/struktura-i-organy-upravleniya-obrazovatelnoj-organizatsii/index.html
+  96	dgmu.ru/files/persdan_terror/ГРАЖДАНЕ ПРТИВ ТЕРРОРИЗМА.html
+  96	dgmu.ru/firmy-partnery-informatiom-about-russain-educational-centre/index.html
+  96	dgmu.ru/kachestvo-obrazovaniya/index.html
+  96	dgmu.ru/plan-meropriyatij-po-obespecheniyu-bezopasnosti-pri-ustanovlenii-razlichnyh-urovnej-terroristicheskoj-opasnosti-na-obektah-fgbou-vo-dgmu-minzdrava-rossii/index.html
+  96	dgmu.ru/svedeniya-ob-obrazovatelnoj-organizatsii/struktura-i-organy-upravleniya-obrazovatelnoj-organizatsii/strukturnye-podrazdeleniya-organy-upravleniya/index.html
+  96	dgmu.ru/wp-content/uploads/2017/01/Konventsiya-Organizatsii-Obedinennyh-Natsij-protiv-korruptsii.html
+  96	dgmu.ru/wp-content/uploads/2017/01/Spisok-filmov-antiterroristicheskoj-napravlennosti-a-takzhe-filmov-formiruyushhih-uvazhitelnoe-otnoshenie.html
+  96	dgmu.ru/wp-content/uploads/2017/01/ZACHETNAYA-KNIZHKA-BEZ-VZYATOK.html
+  96	dgmu.ru/wp-content/uploads/2019/03/SHablon-otcheta-o-samoobsledovanii-fakulteta-DGMU.html
+  96	dgmu.ru/wp-content/uploads/2022/03/Instruktsiya-po-antiterroristicheskoj-bezopasnosti-i-zashhite-sotrudnikov-v-FGBOU-VO-DGMU-Minzdrava-Rossii_2022_compressed.html
+  96	dgmu.ru/wp-content/uploads/2023/01/Sotrudniki-upravleniya-po-rabote-s-obuchayushhimisya-16.01.23-1024x576.html
+
+Target hosts found (subdomains listed separately):
+- dgmu.ru [root]: 14128 URL(s)
+- idpo.dgmu.ru [subdomain]: 384 URL(s)
+- lk.dgmu.ru [subdomain]: 1 URL(s)
+- lms.dgmu.ru [subdomain]: 387 URL(s)
+- unkdp.dgmu.ru [subdomain]: 382 URL(s)
+- xn--80abaqnbpf2a4b.xn--c1abz2a.xn--p1ai [subdomain]: 2 URL(s)
+- xn--90anb4ah.xn--c1abz2a.xn--p1ai [subdomain]: 1 URL(s)
+- xn--c1aenmeoia.xn--c1abz2a.xn--p1ai [subdomain]: 1 URL(s)
+- xn--h1aig2d.xn--c1abz2a.xn--p1ai [subdomain]: 1 URL(s)
+- xn--j1aeebcg3a.xn--c1abz2a.xn--p1ai [subdomain]: 381 URL(s)
