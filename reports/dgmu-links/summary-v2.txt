@@ -1,0 +1,47 @@
+Аудит редирект-заглушек и список страниц для докачки
+HTML redirect stubs: 33
+Цель уже является обычной страницей зеркала (present): 17
+Цель отсутствует в зеркале (missing): 16
+Цель ведёт на другую заглушку / цепочка (stub-chain): 0
+Строк в pages-to-download.txt: 391
+Размер pages-to-download.txt: 32211 bytes
+
+Топ-20 заглушек по входящим ссылкам:
+  648	dgmu.ru/documents/index.html	=> https://dgmu.ru/lokalnye-normativnye-akty/	[present]
+  376	dgmu.ru/schedule/index.html	=> https://dgmu.ru/studentu/raspisanie-zanyatij/	[present]
+  273	dgmu.ru/abitur/index.html	=> https://dgmu.ru/priemnaya-kampaniya/	[present]
+  273	dgmu.ru/departments/index.html	=> https://dgmu.ru/kafedry-2/	[present]
+  273	dgmu.ru/library/index.html	=> https://dgmu.ru/biblioteka/	[present]
+  272	dgmu.ru/faculties/index.html	=> https://dgmu.ru/fakultety/	[present]
+  272	dgmu.ru/faq/index.html	=> https://dgmu.ru/chasto-zadavaemye-voprosy/	[present]
+  272	dgmu.ru/management/index.html	=> https://dgmu.ru/sveden/managers/	[present]
+  272	dgmu.ru/privacy/index.html	=> https://dgmu.ru/ob-universitete/zashhita-personalnyh-dannyh/	[present]
+  272	dgmu.ru/science/index.html	=> https://dgmu.ru/nauka/	[present]
+  272	dgmu.ru/sotrudnikam/index.html	=> https://dgmu.ru/articles/sotrudnikam-fgbou-vo-dgmu-minzdrava-rossii-v-tselyah-bezopasnosti-pri-uchashhennyh-sluchayah-telefonnogo-moshennichestva/	[present]
+  272	dgmu.ru/structure/index.html	=> https://dgmu.ru/sveden/struct/	[present]
+  272	dgmu.ru/vakansii/index.html	=> https://dgmu.ru/articles/vakansii-dlya-trudoustrojstva-vypusknikov-fgbou-vo-dgmu/	[present]
+  272	dgmu.ru/vopros-rektoru/index.html	=> https://dgmu.ru/vopros-rektoru-fgbou-vo-dgmu-minzdrava-rossii/	[present]
+  2	dgmu.ru/eto-dolzhen-znat-kazhdyj/index.html	=> https://dgmu.ru/studentu/eto-dolzhen-znat-kazhdyj/	[missing]
+  2	dgmu.ru/raspisanie-ekzamenov/index.html	=> https://dgmu.ru/studentu/raspisanie-ekzamenov/	[missing]
+  2	dgmu.ru/studentu-vne-ucheby-3/index.html	=> https://dgmu.ru/studentu/studentu-vne-ucheby-3/	[missing]
+  1	dgmu.ru/dissertatsionnyj-sovet/index.html	=> https://dgmu.ru/nauka/upravlenie-po-nauchnoj-innovatsionnoj-i-organizatsionnoj-deyatelnosti/dissertatsionnyj-sovet/	[missing]
+  1	dgmu.ru/dlya-studenta/index.html	=> https://dgmu.ru/studentu/dlya-studenta/	[present]
+  1	dgmu.ru/dogovory-s-lechebnymi-uchrezhdeniyami/index.html	=> https://dgmu.ru/lechebnaya-rabota/dogovory-s-lechebnymi-uchrezhdeniyami/	[missing]
+
+Проверен dgmu.ru/wp-content/uploads/2017/01/Konventsiya-Organizatsii-Obedinennyh-Natsij-protiv-korruptsii.html (96 найденных ссылок): это HTML-шаблон ошибки WordPress 404, а не настоящая страница документа и не копия главной; заголовок страницы: «Страница не найдена &#8212; Дагестанский государственный медицинский университет». Навигация и общие ресурсы шаблона объясняют повторяющиеся ссылки.
+Путь примера: dgmu.ru/wp-content/uploads/2017/01/Konventsiya-Organizatsii-Obedinennyh-Natsij-protiv-korruptsii.html
+Первые 15 строк:
+<!doctype html>
+<html lang="ru-RU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <noscript><style>.home-nav-toggle,.section-nav-toggle,.js-mobile-search-toggle{display:none!important}.home-nav-panel,.section-nav-panel{display:block!important}@media(max-width:1280px){html .mobile-site-search[hidden]{display:block!important}}</style></noscript>
+            <link rel="icon" type="image/png" href="https://dgmu.ru/wp-content/themes/dgmu-final/assets/img/xlogo-dgmu-20261115.png.pagespeed.ic.08tpFsTckG.png">
+        <title>Страница не найдена &#8212; Дагестанский государственный медицинский университет</title>
+<meta name='robots' content='max-image-preview:large'/>
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net'/>
+<style id="wp-img-auto-sizes-contain-inline-css">img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}</style>
+<style id="wp-emoji-styles-inline-css">img.wp-smiley,img.emoji{display:inline!important;border:none!important;box-shadow:none!important;height:1em!important;width:1em!important;margin:0 .07em!important;vertical-align:-.1em!important;background:none!important;padding:0!important}</style>
+<style id="wp-block-library-inline-css">:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122 , 0 , 223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0 , 124 , 186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0 , 107 , 160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0 , 90 , 135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0}}</style>
+<style id="classic-theme-styles-inline-css">.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}</style>

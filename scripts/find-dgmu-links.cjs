@@ -197,7 +197,8 @@ function candidatePaths(rootLabel, urlPath) {
 
 function makeFileIndex(rootDirectory, tree) {
   const exactFiles = new Set(tree.files.map((file) => `${rootDirectory}/${file}`));
-  const lowerFiles = new Set([...exactFiles].map((file) => file.toLowerCase()));
+  const lowerFileMap = new Map([...exactFiles].map((file) => [file.toLowerCase(), file]));
+  const lowerFiles = new Set(lowerFileMap.keys());
   const dirsByBase = new Map();
   for (const directory of tree.directories) {
     const base = path.posix.basename(directory).toLowerCase();
@@ -214,7 +215,7 @@ function makeFileIndex(rootDirectory, tree) {
   }
   for (const values of filesByDirectory.values()) values.sort(compare);
 
-  return { exactFiles, lowerFiles, dirsByBase, filesByDirectory, rootDirectory };
+  return { exactFiles, lowerFiles, lowerFileMap, dirsByBase, filesByDirectory, rootDirectory };
 }
 
 function resolveLocalPath(fileIndex, family, urlPath) {
@@ -268,6 +269,71 @@ function extractCodeUrls(text) {
 function extractRefreshUrl(content) {
   const match = String(content).match(/(?:^|;)\s*url\s*=\s*(?:"([^"]*)"|'([^']*)'|([^;]+))/i);
   return match ? (match[1] ?? match[2] ?? match[3] ?? '').trim() : null;
+}
+
+function extractRedirectDetails(html) {
+  let metaTarget = null;
+  const metaPattern = /<meta\b[^>]*>/gi;
+  let match;
+  while ((match = metaPattern.exec(html))) {
+    const attrs = parseAttributes(match[0]);
+    if ((attrs.get('http-equiv') || '').trim().toLowerCase() === 'refresh') {
+      metaTarget = extractRefreshUrl(attrs.get('content') || '');
+      if (metaTarget) break;
+    }
+  }
+
+  const movedTitle = /<title\b[^>]*>[\s\S]*?page\s+has\s+moved[\s\S]*?<\/title\s*>/i.test(html);
+  const shortFile = Buffer.byteLength(html, 'utf8') < 2048;
+  const locationPattern = /(?:(?:window|document)\s*\.\s*)?location(?:\s*\.\s*href)?\s*(?:\.\s*replace\s*\(|=)\s*(['"])(.*?)\1/ig;
+  const locationMatch = shortFile ? locationPattern.exec(html) : null;
+  const locationTarget = locationMatch ? locationMatch[2].trim() : null;
+  const isStub = Boolean(metaTarget || movedTitle || locationTarget);
+  if (!isStub) return null;
+
+  return {
+    detectedBy: [
+      ...(metaTarget ? ['meta-refresh'] : []),
+      ...(movedTitle ? ['page-has-moved-title'] : []),
+      ...(locationTarget ? ['short-file-location'] : []),
+    ],
+    targetHref: metaTarget || locationTarget || null,
+  };
+}
+
+function normalizeParsedUrl(parsed) {
+  let urlPath = parsed.pathname.replace(/\/{2,}/g, '/').replace(/\/index\.(?:html?|php)$/i, '/');
+  if (!urlPath) urlPath = '/';
+  urlPath = ensureTrailingSlashForDirectory(urlPath);
+  const port = parsed.port && !((parsed.protocol === 'https:' && parsed.port === '443') || (parsed.protocol === 'http:' && parsed.port === '80')) ? `:${parsed.port}` : '';
+  return `${parsed.protocol}//${canonicalHost(parsed.hostname)}${port}${urlPath}${parsed.search}`;
+}
+
+function findExistingLocalPath(root, urlPath) {
+  for (const candidate of candidatePaths(root.directory, urlPath)) {
+    if (root.fileIndex.exactFiles.has(candidate)) return candidate;
+    const caseInsensitiveMatch = root.fileIndex.lowerFileMap.get(candidate.toLowerCase());
+    if (caseInsensitiveMatch) return caseInsensitiveMatch;
+  }
+  return null;
+}
+
+function resolveRedirectTarget(rawHref, sourceRoot, sourceRelativePath, roots) {
+  if (!rawHref) return { normalizedUrl: null, targetRoot: null, targetLocalFile: null, parsed: null };
+  try {
+    const base = `https://${sourceRoot.canonicalDomain}${sourcePageUrlPath(sourceRelativePath)}`;
+    const parsed = new URL(decodeHtmlEntities(rawHref.trim()), base);
+    if (!['http:', 'https:'].includes(parsed.protocol)) return { normalizedUrl: null, targetRoot: null, targetLocalFile: null, parsed: null };
+    const targetRoot = [...roots.values()].find((root) => canonicalHost(root.canonicalDomain) === canonicalHost(parsed.hostname)) || null;
+    return {
+      normalizedUrl: normalizeParsedUrl(parsed),
+      targetRoot,
+      targetLocalFile: targetRoot ? findExistingLocalPath(targetRoot, parsed.pathname) : null,
+      parsed,
+    };
+  } catch {
+    return { normalizedUrl: null, targetRoot: null, targetLocalFile: null, parsed: null };
+  }
 }
 
 function sourcePageUrlPath(sourceRelativePath) {
@@ -474,6 +540,83 @@ function main() {
     }
   }
 
+  const stubRecords = [];
+  const stubByFile = new Map();
+  for (const root of roots.values()) {
+    for (const relativePath of root.files) {
+      if (!['.html', '.htm'].includes(path.extname(relativePath).toLowerCase())) continue;
+      const html = fs.readFileSync(path.join(root.absoluteRoot, ...relativePath.split('/')), 'utf8');
+      const redirect = extractRedirectDetails(html);
+      if (!redirect) continue;
+      const file = `${root.directory}/${relativePath}`;
+      const resolvedTarget = resolveRedirectTarget(redirect.targetHref, root, relativePath, roots);
+      const stub = {
+        key: file,
+        file,
+        detectedBy: redirect.detectedBy,
+        targetHref: redirect.targetHref,
+        targetUrl: resolvedTarget.normalizedUrl,
+        targetRoot: resolvedTarget.targetRoot,
+        targetLocalFile: resolvedTarget.targetLocalFile,
+        targetFilePresent: Boolean(resolvedTarget.targetLocalFile),
+        incomingLinks: new Map(),
+      };
+      stubRecords.push(stub);
+      stubByFile.set(file, stub);
+    }
+  }
+
+  for (const root of roots.values()) {
+    for (const relativePath of root.files) {
+      if (!['.html', '.htm'].includes(path.extname(relativePath).toLowerCase())) continue;
+      const html = fs.readFileSync(path.join(root.absoluteRoot, ...relativePath.split('/')), 'utf8');
+      const sourceFile = `${root.directory}/${relativePath}`;
+      extractHtmlReferences(html, (raw, roles, context) => {
+        if (context.attribute !== 'href' || !['a', 'area'].includes(context.tagName)) return;
+        const target = resolveRedirectTarget(raw, root, relativePath, roots);
+        if (!target.targetRoot || !target.targetLocalFile) return;
+        const stub = stubByFile.get(target.targetLocalFile);
+        if (!stub) return;
+        const incomingKey = `${sourceFile}\0${String(raw).trim()}`;
+        const incoming = stub.incomingLinks.get(incomingKey) || { source: sourceFile, href: String(raw).trim(), count: 0 };
+        incoming.count += 1;
+        stub.incomingLinks.set(incomingKey, incoming);
+      });
+    }
+  }
+
+  function traceStub(stub, visited = []) {
+    const chain = [...visited, stub.file];
+    if (!stub.targetUrl || !stub.targetRoot || !stub.targetLocalFile) {
+      return { status: 'missing', terminalStatus: 'missing', finalTargetUrl: stub.targetUrl, chain, cycle: false };
+    }
+    const nextStub = stubByFile.get(stub.targetLocalFile);
+    if (!nextStub) {
+      return { status: 'present', terminalStatus: 'present', finalTargetUrl: stub.targetUrl, chain, cycle: false };
+    }
+    if (chain.includes(nextStub.file)) {
+      return { status: 'stub-chain', terminalStatus: 'stub-chain', finalTargetUrl: nextStub.targetUrl, chain: [...chain, nextStub.file], cycle: true };
+    }
+    const tail = traceStub(nextStub, chain);
+    return { ...tail, status: 'stub-chain' };
+  }
+
+  for (const stub of stubRecords) {
+    stub.targetIsStub = Boolean(stub.targetLocalFile && stubByFile.has(stub.targetLocalFile));
+    const trace = traceStub(stub);
+    stub.targetStatus = trace.status;
+    stub.terminalStatus = trace.terminalStatus;
+    stub.finalTargetUrl = trace.finalTargetUrl;
+    stub.redirectChain = trace.chain;
+    stub.cycle = trace.cycle;
+    stub.incoming = [...stub.incomingLinks.values()].sort((a, b) => compare(a.source, b.source) || compare(a.href, b.href));
+    stub.inboundFileCount = new Set(stub.incoming.map((item) => item.source)).size;
+    stub.inboundLinkCount = stub.incoming.reduce((sum, item) => sum + item.count, 0);
+    delete stub.incomingLinks;
+    delete stub.targetRoot;
+  }
+  stubRecords.sort((a, b) => compare(a.file, b.file));
+
   const serializedRecords = [...records.values()].map((record) => {
     const family = hostFamily(record.host);
     let status;
@@ -510,6 +653,39 @@ function main() {
     record.status === 'missing'
     && downloadKinds.has(record.kind)
     && roleList(record).some((role) => downloadRoles.has(role)));
+
+  function isCleanRootPage(url) {
+    try {
+      const parsed = new URL(url);
+      if (parsed.hostname !== 'dgmu.ru' || parsed.search) return false;
+      if (classifyKind(parsed.pathname) !== 'page') return false;
+      const pathname = safeDecode(parsed.pathname).toLowerCase();
+      return !/(?:^|\/)(?:wp-json|wp-admin|feed)(?:\/|$)/.test(pathname)
+        && !/(?:^|\/)xmlrpc(?:\.php)?(?:\/|$)/.test(pathname)
+        && !/[?&]replytocom(?:=|&|$)/i.test(url);
+    } catch {
+      return false;
+    }
+  }
+
+  const pageDownloadUrls = new Set(serializedRecords
+    .filter((record) => record.status === 'missing' && record.kind === 'page' && record.host === 'dgmu.ru' && !record.hasQuery && isCleanRootPage(record.url))
+    .map((record) => record.url));
+  for (const stub of stubRecords) {
+    if (stub.terminalStatus === 'missing' && stub.finalTargetUrl && isCleanRootPage(stub.finalTargetUrl)) {
+      pageDownloadUrls.add(stub.finalTargetUrl);
+    }
+  }
+  const pagesToDownload = [...pageDownloadUrls].sort(compare);
+  const pagesToDownloadText = `${pagesToDownload.join('\n')}${pagesToDownload.length ? '\n' : ''}`;
+  const documentsNotMirrored = serializedRecords
+    .filter((record) => record.kind === 'document' && record.status === 'missing')
+    .sort((a, b) => compare(a.url, b.url));
+  const documentsNotMirroredText = [
+    '# Ссылок на URL\tURL; документы не скачивать автоматически.',
+    ...documentsNotMirrored.map((record) => `${record.count}\t${record.url}`),
+    '',
+  ].join('\n');
 
   const perHost = new Map();
   for (const record of toDownload) {
@@ -557,6 +733,52 @@ function main() {
   const linksForJson = serializedRecords.map(({ _roles, _originalHosts, ...record }) => record);
   const metaAndCode = serializedRecords.filter((record) => roleList(record).some((role) => role === 'meta' || role === 'code'));
   const brokenRelativeList = [...brokenRelative.values()].sort((a, b) => compare(a.source, b.source) || compare(a.href, b.href) || compare(a.resolvedTo, b.resolvedTo));
+  const redirectStubsJson = stubRecords.map(({ key, ...stub }) => stub);
+  const redirectStubLines = ['# Файл-заглушка\tURL цели\tСтатус цели\tСсылающихся файлов\tСсылок'];
+  for (const stub of stubRecords) {
+    redirectStubLines.push(`${stub.file}\t${stub.targetUrl || '(цель не определена)'}\t${stub.targetStatus}\t${stub.inboundFileCount}\t${stub.inboundLinkCount}`);
+    for (const incoming of stub.incoming) {
+      redirectStubLines.push(`  <- ${incoming.source}\thref=${incoming.href}${incoming.count > 1 ? `\tповторов=${incoming.count}` : ''}`);
+    }
+  }
+  const redirectStubsText = `${redirectStubLines.join('\n')}\n`;
+  const stubStatusCounts = new Map([['present', 0], ['missing', 0], ['stub-chain', 0]]);
+  for (const stub of stubRecords) stubStatusCounts.set(stub.targetStatus, (stubStatusCounts.get(stub.targetStatus) || 0) + 1);
+  const topStubs = [...stubRecords]
+    .sort((a, b) => b.inboundLinkCount - a.inboundLinkCount || compare(a.file, b.file))
+    .slice(0, 20);
+  const samplePage = [...sourceOccurrences.entries()]
+    .filter(([source, count]) => source.startsWith('dgmu.ru/wp-content/uploads/') && source.toLowerCase().endsWith('.html') && count >= 96)
+    .sort((a, b) => b[1] - a[1] || compare(a[0], b[0]))[0];
+  let sampleAnalysis = 'Пример HTML-файла из wp-content/uploads с 96 ссылками не найден в этом зеркале.';
+  let sampleLines = [];
+  if (samplePage) {
+    const [samplePath, sampleLinkCount] = samplePage;
+    const sampleAbsolute = path.join(REPO_ROOT, ...samplePath.split('/'));
+    const sampleHtml = fs.readFileSync(sampleAbsolute, 'utf8');
+    const sampleText = sampleHtml.split(/\r?\n/);
+    sampleLines = sampleText.slice(0, 15);
+    const isErrorTemplate = /class=["'][^"']*error404/i.test(sampleHtml) && /<h1[^>]*>\s*404\s*<\/h1>/i.test(sampleHtml);
+    const title = (sampleHtml.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i) || [null, ''])[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    sampleAnalysis = `Проверен ${samplePath} (${sampleLinkCount} найденных ссылок): ${isErrorTemplate ? 'это HTML-шаблон ошибки WordPress 404, а не настоящая страница документа и не копия главной' : 'тип страницы требует отдельной ручной интерпретации'}; заголовок страницы: «${title}». Навигация и общие ресурсы шаблона объясняют повторяющиеся ссылки.`;
+  }
+  const summaryV2 = [
+    'Аудит редирект-заглушек и список страниц для докачки',
+    `HTML redirect stubs: ${stubRecords.length}`,
+    `Цель уже является обычной страницей зеркала (present): ${stubStatusCounts.get('present')}`,
+    `Цель отсутствует в зеркале (missing): ${stubStatusCounts.get('missing')}`,
+    `Цель ведёт на другую заглушку / цепочка (stub-chain): ${stubStatusCounts.get('stub-chain')}`,
+    `Строк в pages-to-download.txt: ${pagesToDownload.length}`,
+    `Размер pages-to-download.txt: ${Buffer.byteLength(pagesToDownloadText, 'utf8')} bytes`,
+    '',
+    'Топ-20 заглушек по входящим ссылкам:',
+    ...(topStubs.length ? topStubs.map((stub) => `  ${stub.inboundLinkCount}\t${stub.file}\t=> ${stub.targetUrl || '(цель не определена)'}\t[${stub.targetStatus}]`) : ['  (заглушек нет)']),
+    '',
+    sampleAnalysis,
+    ...(samplePage ? [`Путь примера: ${samplePage[0]}`, 'Первые 15 строк:'] : []),
+    ...sampleLines,
+    '',
+  ].join('\n').replace(/\n+$/, '\n');
 
   fs.mkdirSync(OUTPUT_DIR, { recursive: true });
   fs.writeFileSync(path.join(OUTPUT_DIR, 'summary.txt'), summary, 'utf8');
@@ -569,6 +791,11 @@ function main() {
   fs.writeFileSync(path.join(OUTPUT_DIR, 'meta-and-code-links.txt'), `${metaAndCode.map((record) => `${stableRoleValue(new Set(roleList(record)))}\t${record.status}\t${record.url}`).join('\n')}${metaAndCode.length ? '\n' : ''}`, 'utf8');
   fs.writeFileSync(path.join(OUTPUT_DIR, 'broken-relative-links.json'), `${JSON.stringify(brokenRelativeList, null, 2)}\n`, 'utf8');
   fs.writeFileSync(path.join(OUTPUT_DIR, 'broken-relative-links.txt'), `${brokenRelativeList.map((item) => `${item.source}\t${item.href}\t=> ${item.resolvedTo}${item.suggestedTarget ? `\tSuggested: ${item.suggestedTarget}` : ''}`).join('\n')}${brokenRelativeList.length ? '\n' : ''}`, 'utf8');
+  fs.writeFileSync(path.join(OUTPUT_DIR, 'redirect-stubs.json'), `${JSON.stringify(redirectStubsJson, null, 2)}\n`, 'utf8');
+  fs.writeFileSync(path.join(OUTPUT_DIR, 'redirect-stubs.txt'), redirectStubsText, 'utf8');
+  fs.writeFileSync(path.join(OUTPUT_DIR, 'pages-to-download.txt'), pagesToDownloadText, 'utf8');
+  fs.writeFileSync(path.join(OUTPUT_DIR, 'documents-not-mirrored.txt'), documentsNotMirroredText, 'utf8');
+  fs.writeFileSync(path.join(OUTPUT_DIR, 'summary-v2.txt'), summaryV2, 'utf8');
 
   const httrackHelp = spawnSync('httrack', ['--help'], { encoding: 'utf8', stdio: 'pipe' });
   const httrackAvailable = !httrackHelp.error;
@@ -583,8 +810,12 @@ function main() {
     '',
     '- `summary.txt` — сводка сканирования и найденных целевых хостов.',
     '- `links.json` — уникальные нормализованные URL, роли, наличие в зеркале и источники.',
-    '- `urls-to-download.txt` — отсутствующие страницы/документы/изображения/медиа для HTTrack.',
-    '- `urls-to-download__<host>.txt` — те же ссылки, разбитые по хостам.',
+    '- `pages-to-download.txt` — короткий список недостающих страниц dgmu.ru; основной список для HTTrack.',
+    '- `documents-not-mirrored.txt` — отсутствующие документы и число ссылок на каждый; не для автоматической загрузки.',
+    '- `redirect-stubs.json` / `.txt` — редирект-заглушки, цепочки и ведущие на них href.',
+    '- `summary-v2.txt` — сводка заглушек и проверка HTML-примера из uploads.',
+    '- `urls-to-download.txt` — расширенный список недостающих страниц, документов, изображений и медиа.',
+    '- `urls-to-download__<host>.txt` — расширенный список, разбитый по хостам.',
     '- `meta-and-code-links.txt` — ссылки из метаданных и кода для ручной проверки.',
     '- `broken-relative-links.json` / `.txt` — относительные ссылки, для которых не найден локальный файл.',
     '',
@@ -599,7 +830,7 @@ function main() {
     'Из этой папки выполните:',
     '',
     '```sh',
-    'httrack -%L "urls-to-download.txt" -O "./hts-out" -r0 -v',
+    'httrack -%L "pages-to-download.txt" -O "./hts-out" -r0 -v',
     '```',
     '',
     'Глубина `-r0` не обходит страницы сверх перечисленных URL; список содержит адреса разных целевых хостов. Для отдельного поддомена укажите соответствующий `urls-to-download__<host>.txt` в параметре `-%L`. Скрипт не запускает HTTrack; перед загрузкой проверьте синтаксис команды. Не загружайте URL из `meta-and-code-links.txt` без отдельной проверки.',
@@ -610,7 +841,7 @@ function main() {
   console.log(`HTML scanned: ${htmlFilesScanned}; CSS/JS/JSON scanned: ${codeFilesScanned}`);
   console.log(`Unique URLs: ${serializedRecords.length}; URLs to download: ${toDownload.length}`);
   console.log(`Pagefind-independent mirror presence check complete; reports: ${path.relative(REPO_ROOT, OUTPUT_DIR)}`);
-  console.log(`Broken relative links: ${brokenRelativeList.length}`);
+  console.log(`Broken relative links: ${brokenRelativeList.length}; redirect stubs: ${stubRecords.length}; pages to download: ${pagesToDownload.length}`);
 }
 
 main();
